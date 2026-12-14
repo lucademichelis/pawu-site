@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy — Pawu</title>
-  <meta name="description" content="Privacy Policy for the Pawu iOS app.">
+  <meta name="description" content="Privacy Policy for the Pawu iOS mobile application.">
   <link rel="icon" type="image/png" href="./assets/favicon.png">
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
   <link rel="stylesheet" href="./styles.css">
@@ -30,58 +30,89 @@
       <div class="doc-header">
         <span class="pill-badge">Legal</span>
         <h1 style="margin-top: 12px;">Privacy Policy</h1>
-        <p class="meta">Last Updated: December 2026</p>
+        <p class="meta">Effective &amp; Last Updated: December 14, 2026</p>
       </div>
 
-      <p>Luca Demichelis ("we", "our", or "us") operates the <strong>Pawu</strong> mobile application (the "App"). This Privacy Policy explains what information we collect, how we use and share it, and the rights and choices you have regarding your data.</p>
+      <p>Luca Demichelis ("<strong>Pawu</strong>", "<strong>we</strong>", "<strong>our</strong>", or "<strong>us</strong>") operates the <strong>Pawu</strong> iOS mobile application and related website (collectively, the "<strong>App</strong>" or "<strong>Service</strong>"). This Privacy Policy describes what information we collect, how and why we process it, which third-party service providers help us deliver the App, and how you can exercise your privacy rights, including instant in-app account and data deletion.</p>
 
-      <h2>1. Information We Collect</h2>
+      <div class="callout lime">
+        <p><strong>Privacy Summary:</strong> We do <strong>not</strong> sell your personal data, we do <strong>not</strong> collect Apple's Advertising Identifier (IDFA), and we do <strong>not</strong> track you across third-party apps or websites for targeted advertising.</p>
+      </div>
+
+      <h2>1. Data Controller</h2>
+      <p>For purposes of applicable data protection laws (including the EU/UK General Data Protection Regulation), the data controller responsible for your personal information is <strong>Luca Demichelis</strong>, reachable at <a href="mailto:supportpawu@gmail.com">supportpawu@gmail.com</a>.</p>
+
+      <h2>2. Information We Collect</h2>
+      <p>We practice data minimization and collect only the information necessary to provide, back up, secure, and improve Pawu:</p>
       <ul>
-        <li><strong>Pet Profile &amp; Onboarding Details:</strong> Information you voluntarily enter about your pet (such as name, species, breed, age, weight, lifestyle, and daily care goals) to generate personalized routines and wellness scores.</li>
-        <li><strong>Photos &amp; AI Scan Inputs:</strong> Images you explicitly capture or upload (such as photos of your pet, food, or home environment) and custom goal text when using our AI features.</li>
-        <li><strong>Account &amp; Contact Information:</strong> If you create an account or contact support, we collect the email address or account identifier you provide.</li>
-        <li><strong>Subscription &amp; Purchase Status:</strong> Subscription status and entitlement records provided by Apple and our subscription management service. We never collect or store your payment card or banking information.</li>
-        <li><strong>Usage &amp; Diagnostics Data:</strong> In-app events, feature interactions, crash logs, and basic device metadata (such as iOS version and device model) used to keep Pawu reliable and improve the experience.</li>
+        <li><strong>On-Device Onboarding Drafts (Pre-Sign-In):</strong> While you complete the initial onboarding questionnaire before signing in, your answers are stored locally on your iPhone so you do not lose progress. They are not uploaded to our cloud database unless and until you authenticate an account.</li>
+        <li><strong>Account &amp; Authentication Data:</strong> When you choose to sign in using <strong>Sign in with Apple</strong> or <strong>Sign in with Google</strong>, we receive a unique authentication identifier (UID), your name (if shared by you or your provider), and your email address (including Apple's private relay address if you select <em>Hide My Email</em>). We never receive or store your Apple ID or Google password.</li>
+        <li><strong>Pet Profile, Routine &amp; Habit Data:</strong> Information you voluntarily enter or update about your pet and care preferences—such as pet name, species, breed, age, size, weight, unit preference (lbs/kg), known sensitivities, vaccination/health notes, feeding schedule, hygiene routine, activity level, daily time availability, care budget tier, routine completion streaks, and check-in history.</li>
+        <li><strong>Photos &amp; AI Checkup Inputs:</strong> Photographs you explicitly capture with the in-app camera or select via the iOS Photo Picker (such as photos of your pet, their indoor/outdoor living space, and their meal bowl or food packaging), along with optional written food descriptions or owner observation notes submitted during initial setup or periodic routine checkups. Images are compressed on your device prior to transmission.</li>
+        <li><strong>Subscription &amp; Entitlement Metadata:</strong> All payments are processed directly by Apple via StoreKit. We never receive, process, or store your credit card number, Apple Pay details, or billing address. Through Apple StoreKit 2 and our subscription infrastructure provider (Superwall), we process your pseudonymous app account token (UUID), active entitlement status, product identifiers, introductory/free-trial status, and renewal or expiration timestamps.</li>
+        <li><strong>Diagnostics, Crash Logs, Usage &amp; Security Data:</strong> Crash reports and stack traces (associated with your Firebase UID when signed in to help troubleshoot issues), non-advertising app interaction events, basic device metadata (device model, iOS version, language/locale, app version), and cryptographic device-integrity tokens generated via Apple App Attest / DeviceCheck to protect our AI and cloud endpoints against abuse.</li>
+        <li><strong>Support Communications:</strong> If you email us, we collect your email address and any information you choose to include in your message so we can assist you.</li>
       </ul>
 
-      <h2>2. How We Use Your Information</h2>
+      <h2>3. Device Permissions</h2>
       <ul>
-        <li>To deliver core features, including gamified daily goals, streaks, wellness scores, and AI-assisted visual insights.</li>
-        <li>To manage active subscriptions and allow you to restore purchases across devices.</li>
-        <li>To monitor app stability, fix bugs, and improve product design.</li>
-        <li>To respond to your customer support or data deletion requests.</li>
+        <li><strong>Camera (<code>AVFoundation</code>):</strong> Requested only when you tap to take a photo of your pet, living space, or food. Camera access is optional: you can select existing photos for pet and living space slots or type your pet's food description directly. You can revoke camera access anytime in iOS <strong>Settings &gt; Privacy &amp; Security &gt; Camera</strong>.</li>
+        <li><strong>Photo Selection (iOS <code>PhotosPicker</code>):</strong> When you choose a photo from your library, Pawu uses Apple's system out-of-process Photo Picker. Pawu receives <strong>only</strong> the specific image(s) you tap and never requests or gains access to your broader photo library.</li>
+        <li><strong>Notifications (<code>UserNotifications</code>):</strong> Optional permission used to schedule local reminders on your device (such as daily care rituals, incomplete setup reminders, and free-trial expiration reminders prior to renewal). You can turn reminders off anytime inside Pawu (<strong>Pet</strong> tab &gt; <strong>Daily Reminders</strong>) or in iOS <strong>Settings &gt; Notifications &gt; Pawu</strong>.</li>
       </ul>
 
-      <h2>3. Third-Party AI Processing &amp; Service Providers</h2>
-      <p>We do not sell your personal data. To operate Pawu, we share only the necessary data with trusted third-party service providers under strict privacy and security obligations:</p>
+      <h2>4. How We Use Your Information &amp; Legal Bases</h2>
+      <p>We use the information above strictly for the following purposes (and, where EEA/UK data protection law applies, under the corresponding legal bases):</p>
       <ul>
-        <li><strong>Google Gemini API (via Firebase AI Logic):</strong> When you choose to submit photos or text for AI analysis or goal suggestions, those inputs are securely transmitted to Google's Gemini AI service solely to generate your requested in-app insights and scores. Before your first AI request, Pawu asks for your explicit consent. Please avoid capturing sensitive personal details (such as IDs, faces, or home addresses) in uploaded photos.</li>
-        <li><strong>Google Firebase:</strong> Used for cloud backend infrastructure, authentication, and secure storage of your pet profiles and routines.</li>
-        <li><strong>Apple App Store &amp; Superwall:</strong> Used to display subscription options, process in-app purchases through Apple, and verify active entitlements.</li>
-        <li><strong>Mixpanel:</strong> Used for product analytics to understand how features are used and improve Pawu.</li>
+        <li><strong>Providing &amp; Syncing the Service (Performance of a Contract):</strong> Generating tailored pet care schedules, tracking daily rituals and streaks, backing up your pet profile and checkup history across devices, and verifying active subscription entitlements.</li>
+        <li><strong>AI Visual &amp; Routine Assessments (User-Initiated / Consent &amp; Contract):</strong> Processing the pet photos, food/environment images, and profile context you submit to generate wellness sub-scores (Skin &amp; Coat, Physique, Environment, Nutrition), routine adjustments, and care suggestions.</li>
+        <li><strong>Security, Abuse Prevention &amp; Stability (Legitimate Interests):</strong> Verifying authentic app instances via Apple App Attest / Firebase App Check, diagnosing crashes, fixing bugs, and understanding aggregate feature performance without advertising tracking.</li>
+        <li><strong>Customer Support &amp; Legal Compliance (Contract &amp; Legal Obligation):</strong> Responding to your inquiries, fulfilling privacy/deletion requests, and complying with applicable laws.</li>
       </ul>
 
-      <h2>4. Data Retention &amp; Deletion</h2>
-      <p>We retain your data only for as long as your account remains active or as needed to provide the App. You may delete your account and associated data at any time:</p>
+      <h2>5. Third-Party AI Processing &amp; Service Providers</h2>
+      <p>We do not sell or rent your data to data brokers or advertisers. We share limited data strictly with trusted service providers ("sub-processors") bound by confidentiality, security, and data-processing terms solely to operate Pawu:</p>
       <ul>
-        <li>Directly inside the App under <strong>Settings &gt; Delete Account</strong>.</li>
-        <li>By emailing <a href="mailto:supportpawu@gmail.com">supportpawu@gmail.com</a> with the subject line "Data Deletion Request".</li>
+        <li><strong>Google Gemini API via Firebase AI Logic (Google LLC):</strong> When you initiate an AI photo assessment or routine checkup, your submitted compressed images (pet, living space, and/or food), written notes, and pet profile parameters (such as species, breed, age, weight, and care habits) are transmitted over encrypted HTTPS to Google's Gemini generative AI service via Firebase AI Logic solely to return structured wellness scores and care routine suggestions to your device. Do not include faces, government IDs, financial documents, address labels, or other sensitive personal information of human individuals in photos submitted for pet analysis.</li>
+        <li><strong>Google Firebase (Google LLC):</strong> Provides authentication (<code>Firebase Auth</code>), cloud database storage for pet profiles and checkup records (<code>Cloud Firestore</code>), encrypted cloud storage for your pet and checkup photos (<code>Cloud Storage for Firebase</code>), device attestation (<code>Firebase App Check</code>), crash diagnostics (<code>Firebase Crashlytics</code>), and non-advertising core product analytics (<code>FirebaseAnalyticsCore</code>, configured without IDFA collection).</li>
+        <li><strong>Superwall (Superwall, Inc.):</strong> Manages subscription paywall presentation, introductory offer / free-trial eligibility, and StoreKit 2 entitlement state. Superwall receives a pseudonymous UUID, subscription status, onboarding/pet attributes (such as species, breed, age, weight, and care goal) to tailor plan presentation, and—once you sign in—account metadata (UID, name, email, and auth provider) to assist with account restoration and customer support.</li>
+        <li><strong>Apple Inc.:</strong> Processes in-app purchases and subscription billing (App Store / StoreKit 2), authenticates users who choose <em>Sign in with Apple</em>, and validates hardware integrity tokens via <em>App Attest / DeviceCheck</em>.</li>
       </ul>
-      <p>Upon verification, we permanently delete your account and personal data from our active systems within 30 days, unless retention is required by law.</p>
+      <p>For further details on our primary infrastructure providers' privacy practices, please review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>, <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy and Security in Firebase</a>, <a href="https://superwall.com/privacy" target="_blank" rel="noopener noreferrer">Superwall's Privacy Policy</a>, and <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple's Privacy Policy</a>.</p>
 
-      <h2>5. Children's Privacy</h2>
-      <p>Pawu is not intended for children under the age of 13 (or the equivalent minimum age in your jurisdiction), and we do not knowingly collect personal information from children. If you believe a child has submitted personal data, please contact us so we can promptly remove it.</p>
+      <h2>6. Data Security &amp; International Transfers</h2>
+      <p>All network communications between Pawu and our cloud/AI providers are encrypted in transit using TLS/HTTPS, and cloud data stored in Firebase is encrypted at rest. Our infrastructure providers (such as Google and Superwall) may process and store data on servers located in the United States and other jurisdictions outside your country of residence. Where required by law, international transfers are protected by recognized legal safeguards, such as the European Commission's Standard Contractual Clauses (SCCs) and the EU-U.S. Data Privacy Framework.</p>
 
-      <h2>6. Your Privacy Rights</h2>
-      <p>Depending on your region (including the EEA, United Kingdom, and California), you may have the right to access, correct, export, or delete your personal data, or withdraw consent for AI data processing. To exercise any of these rights, email us at <a href="mailto:supportpawu@gmail.com">supportpawu@gmail.com</a>.</p>
+      <h2>7. Data Retention &amp; Account Deletion</h2>
+      <p>We retain your cloud account data, pet profile, and checkup photos only while your account remains active so you can track your pet's progress and restore your profile across devices. You have full control to erase your data at any time:</p>
+      <ul>
+        <li><strong>Instant In-App Deletion:</strong> Open Pawu, go to the <strong>Pet</strong> tab (<strong>Profile</strong>), scroll to the bottom, tap <strong>Delete Account &amp; Data</strong>, and confirm <strong>Delete Account &amp; All Data</strong>. This immediately deletes your pet profile, checkup records, uploaded photos from our Firebase cloud servers, your Firebase Authentication user record, and local app data on your device. (For security, Apple or Google may prompt you to re-authenticate before permanent deletion completes.)</li>
+        <li><strong>Local-Only Reset (If Not Signed In):</strong> If you have not linked a cloud account, tapping <strong>Reset Local Profile</strong> or deleting the App from your iPhone removes all locally stored data from your device.</li>
+        <li><strong>Deletion by Email:</strong> If you no longer have access to the App, email <a href="mailto:supportpawu@gmail.com?subject=Pawu%20Data%20Deletion%20Request">supportpawu@gmail.com</a> from the email address associated with your account. Upon verification, we permanently delete your account and personal data within 30 days, except where limited retention is strictly required by applicable law.</li>
+      </ul>
+      <p><em>Note:</em> Deleting your Pawu account does <strong>not</strong> automatically cancel an active Apple App Store subscription, because Apple manages billing independently. Please cancel active subscriptions in iOS <strong>Settings &gt; [Your Name] &gt; Subscriptions</strong>.</p>
 
-      <h2>7. Updates to This Policy</h2>
-      <p>We may update this Privacy Policy periodically. Any changes will be posted on this page with an updated "Last Updated" date.</p>
+      <h2>8. Children's Privacy</h2>
+      <p>Pawu is intended for general audiences of pet owners and is not directed to children under the age of 13 (or under 16 in the European Economic Area / United Kingdom where applicable). We do not knowingly collect personal information from children under these ages. If you are a parent or guardian and believe your child has provided personal information to us, please contact us at <a href="mailto:supportpawu@gmail.com">supportpawu@gmail.com</a> and we will promptly delete it.</p>
 
-      <h2>8. Contact Us</h2>
+      <h2>9. Your Regional Privacy Rights (EEA, UK, California &amp; Other Regions)</h2>
+      <p>Depending on where you live (including under the GDPR, UK GDPR, California CCPA/CPRA, and Brazilian LGPD), you may have the right to:</p>
+      <ul>
+        <li>Access, receive a copy of, or port the personal data we hold about you.</li>
+        <li>Correct inaccurate information (many pet and profile details can be edited directly in the <strong>Pet</strong> tab).</li>
+        <li>Request permanent deletion of your account and personal data.</li>
+        <li>Object to or restrict certain processing, or withdraw consent at any time (for example, by disabling Camera or Notifications permissions or choosing not to submit photos for AI scans).</li>
+        <li>Not be discriminated against for exercising any of your privacy rights. As noted above, we do not "sell" or "share" personal information for cross-context behavioral advertising as defined under the CCPA/CPRA.</li>
+      </ul>
+      <p>To exercise any of these rights, use the in-app controls in the <strong>Pet</strong> tab or contact us at <a href="mailto:supportpawu@gmail.com">supportpawu@gmail.com</a>. You also have the right to lodge a complaint with your local data protection authority.</p>
+
+      <h2>10. Changes to This Privacy Policy</h2>
+      <p>We may update this Privacy Policy from time to time to reflect new features, operational changes, or legal requirements. When we make changes, we will update the "Effective &amp; Last Updated" date at the top of this page and, where required by law, notify you within the App.</p>
+
+      <h2>11. Contact Us</h2>
       <div class="callout">
         <p><strong>Pawu &mdash; Operated by Luca Demichelis</strong><br>
-        Email: <a href="mailto:supportpawu@gmail.com">supportpawu@gmail.com</a></p>
+        Privacy &amp; Data Requests: <a href="mailto:supportpawu@gmail.com">supportpawu@gmail.com</a></p>
       </div>
     </article>
   </main>
